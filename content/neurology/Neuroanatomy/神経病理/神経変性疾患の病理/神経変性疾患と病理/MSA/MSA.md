@@ -1,6 +1,6 @@
 ---
 last_edited: 2025-02-27T00:00:00.000Z
-lastmod: '2026-03-20'
+lastmod: '2026-07-21'
 ---
 
 ### ■ MSA
@@ -11,7 +11,7 @@ lastmod: '2026-03-20'
   - 神経細胞体（neuronal cytoplasmic inclusion: NCI）
   - 神経細胞の核内（neuronal nuclear inclusion）
   - 神経細胞の軸索内（neuroppil threads）
-  などにも蓄積する。
+    などにも蓄積する。
 - **レヴィ小体病では核内にはα-synucleinは蓄積しない**ので、これは大きな違い。
 - 橋底部・小脳が病変の首座の場合、MSA-OPCA type（臨床的にはMSA-C）
 - 線条体・黒質が病変の首座の場合、MSA-SND type（臨床的にはMSA-P）

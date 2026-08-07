@@ -1,6 +1,6 @@
 ---
 last_edited: 2025-02-27T00:00:00.000Z
-lastmod: '2026-03-20'
+lastmod: '2026-07-21'
 ---
 
 部位:: Neurons, Glia
@@ -20,8 +20,8 @@ lastmod: '2026-03-20'
   - argyrophilic thread (=neuropil thread)
   - coiled body
   - tufted astrocyte (房状アストロサイト)←4R-tau
-  ![[Neurology/神経病理/神経変性疾患の病理/神経変性疾患と病理/PSP/media/Untitled 1.png|Untitled 1.png]]
-  などが沈着する。
+      ![[Neurology/神経病理/神経変性疾患の病理/神経変性疾患と病理/PSP/media/Untitled 1.png|Untitled 1.png]]
+      などが沈着する。
 - ADとは少し違う、渦巻き状のNFT（Glubose-shaped NFT）が認められる。
 
 ![[Neurology/神経病理/神経変性疾患の病理/神経変性疾患と病理/PSP/media/Untitled 2.png]]

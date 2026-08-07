@@ -1,6 +1,6 @@
 ---
 last_edited: 2025-02-27T00:00:00.000Z
-lastmod: '2026-03-20'
+lastmod: '2026-07-21'
 ---
 
 ### ■ TDP-43 proteinopathy
@@ -42,7 +42,7 @@ lastmod: '2026-03-20'
   - 軸索近位部にneurofilamentが貯留し腫大したスフェロイド
   - リポフスチンに富む細胞
   - macrophageが細胞を取り囲んで貪食している像（neuronophogia）
-  など、細胞消失に至る様々な過程の細胞が観察される。
+    など、細胞消失に至る様々な過程の細胞が観察される。
 - 残存したニューロンにおいては、細胞質にBunina小体やTDP-43染色陽性のskein-like inclusionやround inclusionを認める。
 
 ### ■ TDP-43病変の評価方法
