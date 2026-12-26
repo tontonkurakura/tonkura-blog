@@ -1,4 +1,9 @@
-# Tonkura Blog
+# Tonkura Blog（アーカイブ済・旧 Next.js 版）
+
+> **移行のお知らせ**: このリポジトリは旧 Next.js 版ブログのアーカイブです。
+> 新しい Astro 版ブログはこちらで運用・更新しています：
+> - リポジトリ: https://github.com/tontonkurakura/tonkura-blog-astro
+> - 公開サイト: https://tonkura-blog-astro.vercel.app
 
 Next.jsで構築された個人ブログサイトです。
 
